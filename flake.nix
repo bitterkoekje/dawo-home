@@ -1,10 +1,10 @@
 {
-	description = "DAWO-Home";
-	
-	inputs = {
-	  nixpkgs.url = github:NixOS/nixpkgs/nixos-26.11";
-	};
+  description = "DAWO-Home";
 
-	outputs = { self, nixpkgs }: {
-	};
+  inputs = {
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
+  };
+
+  outputs = { self, nixpkgs }: {
+  };
 }
